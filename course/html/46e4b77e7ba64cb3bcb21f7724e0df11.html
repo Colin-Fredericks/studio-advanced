@@ -27,13 +27,13 @@ feedback = True
 <p>Here's the part that does the grading.</p>
 <pre><code class="lang-python">def answercheck(e, ans):
 
-  # This pulls from the python_lib.zip file in Files &amp; Uploads.
+  # This pulls from the python_lib.zip file in the Files page.
   return HXGraders.matchingAGrader(ans, right_answer, partial_credit, feedback)
 </code></pre>
 
 <p>Yes, that is the <em>entire</em> part that does the grading. No lines and lines of if/then clauses; it just sends the student-submitted answer away to the library to handle the grading, and returns the result.</p>
 
-<p>If you want to see the grading code itself, here's the whole package: <a href="https://github.com/Colin-Fredericks/hx-py/raw/master/python_lib.zip">python_lib.zip</a>. Take that file, <strong>keep it zipped up</strong>, and drop it in your Files &amp; Uploads. </p>
+<p>If you want to see the grading code itself, here's the whole package: <a href="https://github.com/Colin-Fredericks/hx-py/raw/master/python_lib.zip">python_lib.zip</a>. Take that file, <strong>keep it zipped up</strong>, and drop it in your Files page. </p>
 
 <p>You can find the source code at the <a href="https://github.com/Colin-Fredericks/hx-py" target="_blank">HX-PY GitHub repository</a>. The grading code is <a href="https://opensource.org/licenses/MIT" target="_blank">MIT-licensed</a>, so you can use it in your own courses all you like. It handles grading for matching problems, ordering problems, range-guessing problems, and basically every unusual type you might have seen in different places in this course.</p>
 

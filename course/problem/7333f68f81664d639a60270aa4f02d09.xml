@@ -6,7 +6,7 @@
       <choice correct="false">Change the original form. <choicehint>Don't change the form once it's live! You'll only mess up your data.</choicehint>
 </choice>
       <choice correct="true">Edit the spreadsheet in Google Sheets.</choice>
-      <choice correct="false">Get the CSV from Files &amp; Uploads and edit it. <choicehint>You don't need to download the spreadsheet in this setup - you point to its published URL instead.</choicehint>
+      <choice correct="false">Get the CSV from the Files page and edit it. <choicehint>You don't need to download the spreadsheet in this setup - you point to its published URL instead.</choicehint>
 </choice>
       <choice correct="false">Ask your learners to edit their response. <choicehint>We don't recommend letting learners edit their responses. It's more trouble than it's worth.</choicehint>
 </choice>

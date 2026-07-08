@@ -58,7 +58,7 @@ points_lookup = {
 
 def answercheck(e, ans):
 
-  # This pulls from the python_lib.zip file in Files &amp; Uploads.
+  # This pulls from the python_lib.zip file in the Files page.
   return HXGraders.pathwayGrader(ans, points_lookup, options)
 
 

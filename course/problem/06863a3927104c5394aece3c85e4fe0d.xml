@@ -4,7 +4,7 @@
     <description> Select all that apply.</description>
     <checkboxgroup>
       <choice correct="true">Inserting the code directly into a Raw HTML component.</choice>
-      <choice correct="true">Storing a page in Files &amp; Uploads and inserting it via <code>iframe</code>.</choice>
+      <choice correct="true">Storing a page in the Files page and inserting it via <code>iframe</code>.</choice>
       <choice correct="true">Storing a page somewhere else on the internet and inserting it via <code>iframe</code>.</choice>
     </checkboxgroup>
     <solution>

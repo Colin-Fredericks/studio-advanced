@@ -39,7 +39,7 @@ feedback = True
 
 def answercheck(e, ans):
 
-  # This pulls from the python_lib.zip file in Files &amp; Uploads.
+  # This pulls from the python_lib.zip file in the Files page.
   return HXGraders.matchingAGrader(ans, right_answer, partial_credit, feedback)
 
 
