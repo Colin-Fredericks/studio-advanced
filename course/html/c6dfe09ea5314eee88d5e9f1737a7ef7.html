@@ -1,5 +1,72 @@
 <h3 class="hx-underline">Flowchart of success</h3>
-<a href="/static/Setup_in_edX.pdf" target="_blank"><img style="width:25%" src="/static/Setup_in_edX.png" alt="A flowchart for css use on edX, starting from creating the css file to upload in edX files to reference on the page you'd like it to appear" class="hx-hangright" /></a>
+
+<style>
+  .new-style-flowchart {
+
+    .center-vertical-line{
+      margin-top: 1.2em;
+      border-right: 4px solid black;
+      width: 50%;
+      height: calc(100% - 3em);
+      position: absolute;
+      z-index: -1;
+    }
+
+    position: relative;
+    display: inline-block;
+    text-align: center;
+
+    h4,
+    p {
+      display: inline-block;
+
+      margin: 1em;
+      border: 3px solid black;
+      padding: 1.2em;
+
+      border-radius: 2em;
+      background-color: #bbddff;
+    }
+    ol {
+      padding: 0 1em 0 1em;
+      li {
+        width: fit-content;
+
+        margin: 1em auto 1em auto;
+        border: 2px solid black;
+        padding: 1em 1.2em;
+
+        background-color: rgb(255, 233, 167);
+        border-radius: 0.8em;
+
+        list-style-position: inside;
+
+        :before {
+          content: "";
+        }
+        ::marker {
+          position: relative;
+        }
+      }
+    }
+  }
+</style>
+
+<div class="new-style-flowchart">
+  <div class="center-vertical-line"> </div>
+  <h4>Developing a new course style</h4>
+  <ol>
+    <li>
+      Create a .css document which contains all your favourite HTML formatting
+    </li>
+    <li>Upload css document to the Files page in Studio</li>
+    <li>Make reference to the .css on page, in a 'raw html" component block</li>
+    <li>Use HTML/CSS in any component body on page as required</li>
+    <li>Your content looks nicely formatted in new style</li>
+  </ol>
+  <p>Done!</p>
+</div>
+
 <p>The hardest part of all of using CSS is deciding what you want to design and how you wish it to display. Once you've worked that out, the rest is straightforward. Consistency of code across your course pages is pretty rewarding in the long run (even if it feels like a bit of a slog initially, trust us!).</p>
 <p></p>
 <p>So, you've just made a great .css file. What next?</p>

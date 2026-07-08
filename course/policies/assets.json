@@ -2074,10 +2074,10 @@
             "run": "2T2026",
             "tag": "c4x"
         },
-        "custom_md5": "5801491689b9d117d156510d6ae47a8e",
-        "displayname": "Why use CSS.png",
+        "custom_md5": "f90582b97ac1092c650a63e153c46418",
+        "displayname": "Why_use_CSS.png",
         "filename": "asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@Why_use_CSS.png",
-        "import_path": "Why use CSS.png",
+        "import_path": null,
         "locked": false,
         "thumbnail_location": [
             "c4x",
@@ -3247,6 +3247,24 @@
             null
         ]
     },
+    "nochange.css": {
+        "contentType": "text/css",
+        "content_son": {
+            "category": "asset",
+            "course": "StudioAdv_01",
+            "name": "nochange.css",
+            "org": "Axim",
+            "revision": null,
+            "run": "2T2026",
+            "tag": "c4x"
+        },
+        "custom_md5": "74837d19a6ff3bd19bd42da8580fab9a",
+        "displayname": "nochange.css",
+        "filename": "asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@nochange.css",
+        "import_path": null,
+        "locked": false,
+        "thumbnail_location": null
+    },
     "papaparse.js": {
         "contentType": "text/javascript",
         "content_son": {
@@ -4267,7 +4285,7 @@
             "run": "2T2026",
             "tag": "c4x"
         },
-        "custom_md5": "f8f49d7518ff60a2c832d5af8249c77c",
+        "custom_md5": "b3e2b64fcda54a6e8ae2e28a895410f1",
         "displayname": "stux.css",
         "filename": "asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@stux.css",
         "import_path": "stux.css",

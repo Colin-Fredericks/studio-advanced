@@ -8,6 +8,8 @@
 
   $(document).ready(function(){
     console.log('ready');
+    $('head').append('<link rel="stylesheet" type="text/css" href="/static/nochange.css" >');
+    /* The stylesheet above should cancel out hx.css.  */
     
     let currentStyle = '';
     
@@ -17,6 +19,9 @@
       if(currentStyle !== 'nochange'){
         console.log('setting style to ' + currentStyle);
         $('head').append(stylesheets[currentStyle]);
+      } else {
+        console.log('resetting style');
+        $('head').append()
       }
     });
     
