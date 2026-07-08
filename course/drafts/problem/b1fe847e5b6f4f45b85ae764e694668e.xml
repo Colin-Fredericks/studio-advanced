@@ -1,6 +1,4 @@
 <problem display_name="Test Problem" markdown="null" max_attempts="1" showanswer="finished">
-  <script src="/static/hx.js" type="text/javascript"/>
-  <link href="/static/hx.css" rel="stylesheet" type="text/css"/>
   <p>You're trying to get the answer code below to work on an answer set but the feedback keeps showing</p>
   <pre>
     <code class="lang-markup">&lt;choiceresponse&gt;
