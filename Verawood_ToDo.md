@@ -77,7 +77,7 @@
   - Is CSS still "sticky"? I think this got fixed at some point.
 - **Setup:**
   - Nicer flowchart
-  - It's not named "Files & Uploads" any more.
+  - ✅ It's not named "Files & Uploads" any more.
   - Add notes for course-wide CSS.
   - Add suggested classes for targeting "just in Studio" or "just on live".
 - **Test:**
@@ -225,7 +225,7 @@
 - **Summary:** ok
 - **Setup / Why bother:** ok
 - **Demo:**
-  - Files & Uploads --> Files
+  - ✅ Files & Uploads --> Files
   - Remind people that importing a course overwrites an existing one
 - **Code:**
   - Make sure instructions are good on all scripts in hx-xml repo
@@ -383,7 +383,7 @@ Is it worth looking into other ways to do this? Might be worth removing if not. 
 - **Rationale:**
   - Fix link to [Harvard's repo](https://github.com/HarvardX/js-input-samples/).
 - **Setup:**
-  - "Files & Uploads" is just the Files page these days. Should do a bulk find for this.
+  - ✅ "Files & Uploads" is just the Files page these days. Should do a bulk find for this.
   - Add note about using JS to add questions directly to the page instead of having custom HTML files per question. (Multi-text-box approach rather than logging question.)
 - **Demo:**
   - First problem in demo is broken
