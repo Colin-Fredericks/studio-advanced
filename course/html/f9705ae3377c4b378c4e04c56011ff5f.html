@@ -1,0 +1,47 @@
+<h3 class="hx-underline">CSS Targeting</h3>
+<p>As we've mentioned, it's all too easy to make every div on your page solid black and make everything impossible to read. Targeting your changes precisely will help you avoid those kinds of mistakes. All the usual guidelines around <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity" target="_blank">CSS specificity</a> apply here.</p>
+<p>Sometimes there are style changes that you want to appear in the live view (i.e. to students) but not in Studio. Fortunately, there are two classes that you can use to help with this.</p>
+
+<h4 class="hx-underline">Learner-side structure</h4>
+
+<p>The learning content in the live view looks like this (with some classes trimmed out):</p>
+
+<pre><code class="lang-html">div.<b>xblock-student_view</b>
+  div.vert-mod
+    div.vert.vert0
+      div.<b>xblock-student_view</b>
+    div.vert.vert1
+    ...</code></pre>
+
+<p>You can see the <code>xblock-student_view</code> class in two different div tags, one at the wrapper level and one within each individual component. If you use this selector, you'll be able to target just the content that learners see:</p>
+
+<pre><code class="lang-css">div.xblock-student_view div.xblock-student_view{
+  /* Your styles here */
+}</code></pre>
+
+<p>Why do you need to include it twice? Well...</p>
+
+<h4 class="hx-underline">Author-side structure</h4>
+
+<p>The learning content in the authoring view looks like this (with some classes trimmed out):</p>
+
+<pre><code class="lang-html">div.<b>xblock-author_view</b>
+  ol
+    li.<b>studio-xblock-wrapper</b>
+      section
+        div
+        header
+        article
+          div.<b>xblock-student_view</b>
+    ...</code></pre>
+
+<p>You can see the <code>xblock-author_view</code> class at the top wrapper level, but there's also a <code>xblock-student_view</code> class! That's why you needed to specify it twice in the learner view. In studio If you use this selector, you'll be able to target just the content that course authors see:</p>
+
+<pre><code class="lang-css">li.studio-xblock-wrapper{
+  /* Your styles here */
+}</code></pre>
+
+<div class="hx-redbox">
+<h4><span class="fa fa-warning"><span class="sr-only">Warning</span></span> You can't target "The component I'm in"</h4>
+<p>There's no way in css or javascript to target "the component this code is in". You could specify "the first one on the page" or "the one with this particular ID in it", but there's no reference for "the Raw HTML component that includes this tag".</p>
+</div>

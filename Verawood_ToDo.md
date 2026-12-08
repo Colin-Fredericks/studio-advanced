@@ -78,10 +78,10 @@
 - **Setup:**
   - ✅ Replace flowchart with text.
   - ✅ It's not named "Files & Uploads" any more.
-  - Add notes for course-wide CSS.
-  - Add suggested classes for targeting "just in Studio" or "just on live".
+  - ✅ Add notes for course-wide CSS.
+  - ✅ Add suggested classes for targeting "just in Studio" or "just on live".
 - **Test:**
-  - Add course-wide CSS notes
+  - ✅ Add course-wide CSS notes
 
 ### 1.2 - Selecting advanced problem types
 

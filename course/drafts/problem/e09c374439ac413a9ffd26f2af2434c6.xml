@@ -1,0 +1,18 @@
+<problem display_name="Setup requirements" markdown_edited="false" max_attempts="4" rerandomize="never" show_reset_button="false" showanswer="finished" submission_wait_seconds="0" weight="1.0">
+  <choiceresponse partial_credit="edc">
+    <label>Where can the <code class="lang-markup">&lt;link rel="stylesheet"&gt;</code> code be added in edX Studio to indicate you wish to use a different style sheet on a particular page?</label>
+    <description>Select all that apply.</description>
+    <checkboxgroup>
+      <choice correct="true">In an otherwise empty Raw HTML component</choice>
+      <choice correct="false">In a Text component</choice>
+      <choice correct="true">In a Raw Html component, which can contain other content</choice>
+      <choice correct="true">In Advanced Settings, but just a filename, not the tag.</choice>
+    </checkboxgroup>
+    <solution>
+      <div class="detailed-solution">
+        <p>Explanation</p>
+        <p>You <em>must</em> use a raw HTML component or course-wide settings. It doesn't matter what else is in that component; your css will apply to the entire page.</p>
+      </div>
+    </solution>
+  </choiceresponse>
+</problem>

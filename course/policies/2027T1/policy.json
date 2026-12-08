@@ -1,5 +1,5 @@
 {
-    "course/2T2026": {
+    "course/2027T1": {
         "advanced_modules": [
             "word_cloud",
             "lti_consumer",
@@ -14,11 +14,11 @@
         "cert_html_view_enabled": true,
         "course_image": "StudioAdv_Course_Image_antenna.png",
         "course_wide_css": [
-            "http://local.openedx.io/asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@stux.css",
-            "http://local.openedx.io/asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@hx.css"
+            "http://local.openedx.io/asset-v1:Axim+StudioAdv2+2027T1+type@asset+block@stux.css",
+            "http://local.openedx.io/asset-v1:Axim+StudioAdv2+2027T1+type@asset+block@hx.css"
         ],
         "course_wide_js": [
-            "http://local.openedx.io/asset-v1:Axim+StudioAdv_01+2T2026+type@asset+block@hx.js"
+            "http://local.openedx.io/asset-v1:Axim+StudioAdv2+2027T1+type@asset+block@hx.js"
         ],
         "days_early_for_beta": 10000.0,
         "discussion_topics": {

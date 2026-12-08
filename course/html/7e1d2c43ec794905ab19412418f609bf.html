@@ -1,0 +1,33 @@
+<h3 class="hx-underline">Implementation</h3>
+<p>So, you've just made a great .css file. What next?</p>
+<p></p>
+<p>First, you need to upload the file into your Open edX course. This is just like any other file upload in Studio: </p>
+<blockquote>Content &gt; Files &gt; Upload file</blockquote>
+<p></p>
+<p>Then you need to reference the use of the CSS on each page (unit). There are two options for this:</p>
+<ol>
+  <li>Reference the CSS file on individual pages, one-by-one, using a Raw HTML component. You'll add a link tag, which looks like this:
+  <pre style="width:75%"><code class="lang-html">&#x3C;link rel=&#x22;stylesheet&#x22; type=&#x22;text/css&#x22; href=&#x22;/static/example.css&#x22;&#x3E;</code></pre></li>
+  <li>Reference the CSS in Advanced Settings, which will apply it to every page in the course. For this you'll need the "Web URL" from the Files page. Search for the "Course-wide custom css" setting, and change it to look like this:
+  <pre style="width:75%"><code class="lang-python">["https://something.edx.org/asset-v1:AwesomeX+Aw101+1T2027+type@asset+block@my_style_file.css"]</code></pre></li>
+</ol>
+<p>Do you <em>want</em> it on every page? That's up to you. Sometimes that works just fine; sometimes you'll need to be more precise.</p>
+<p>Remember to change the file references, in the code above, to your own .css file. Also, remember that you <em>must</em> use a Raw HTML component for page-by-page styling, not just a text component, and you <em>must</em> use the Web URL for the course-wide CSS. Follow this link to the the Open edX documentation if you don't remember <a href="https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/course_components/create_html_component.html#options-for-editing-html-components" target="_blank">how to switch between raw and visual editors</a>.</p>
+<p>Then go about your normal page creation. If you have created a new feature such as 'purplebox' or 'hx-underline', these will need to be added into the HTML of the text component on page, for example:</p>
+
+<pre style="width:75%"><code class="lang-html">&#x3C;h4 class="hx-underline"&#x3E;Something I now know&#x3C;/h4&#x3E;
+&#x3C;div class="hx-purplebox"&#x3E;
+&#x3C;p&#x3E;It's pretty cool that this stuff is a lot easier than I thought&#x3C;/p&#x3E;
+&#x3C;/div&#x3E;
+</code></pre>
+<p></p>
+<p>In most cases, your style will be visible in the studio editor interface once you save your text/code. However, what you see in Studio doesn't always look exactly the same as you would expect on the 'live' view, so take a look at the 'preview' to get a better sense of the finished item.</p>
+<p></p>
+<p>Once happy, publish as normal.</p>
+<p></p>
+<p>Not happy or not displaying correctly? Go back to your .css file, make changes as required, then upload again to the file area. No need to change any references on your pages, the style will update automatically - though sometimes you'll need to do a '<a href="https://howtohardrefresh.com/" target="_blank">hard refresh</a>' on your page to get the style sheet to reload.</p>
+<p></p>
+<div class="hx-purplebox">
+  <h4><span class="fa fa-question-circle-o"><span class="sr-only">Question</span></span> Can I use CSS in a problem?</h4>
+  <p>Yes! You just need to specify the full style tag. You can't just use <code class="lang-html">&lt;style&gt;</code>, you have to specify <code class="lang-html">&lt;style type="text/css"&gt;</code>. If you use a link tag, you'll need to <em>close</em> that tag, which you don't need to do in HTML. Problems are XML rather than HTML, and they have more strict validation criteria because of that.</p>
+</div>
